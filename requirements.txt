@@ -1,0 +1,14 @@
+# Bibliothèques nécessaires pour exécuter le notebook
+# (versions testées sur Google Colab : torch 2.14, torchvision 0.29, scikit-learn 1.6)
+
+numpy
+pandas
+matplotlib
+seaborn
+torch
+torchvision
+scikit-learn>=1.6
+kaggle
+
+# Seulement si la partie HOG est incluse dans le notebook
+scikit-image

@@ -1,0 +1,20 @@
+# --- Clé secrète Kaggle : ne JAMAIS la publier ---
+kaggle.json
+
+# --- Dataset (téléchargé automatiquement par le notebook) ---
+data/
+*.zip
+
+# --- Fichiers générés automatiquement par Jupyter / Python ---
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# --- Environnements virtuels ---
+venv/
+.venv/
+env/
+
+# --- Fichiers système ---
+.DS_Store
+Thumbs.db

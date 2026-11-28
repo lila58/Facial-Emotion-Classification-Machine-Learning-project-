@@ -45,7 +45,6 @@ Images JPG
 
 ## Résultats
 
-> ✏️ À compléter avec les résultats finaux du notebook.
 
 | Modèle | Accuracy (test) | Macro F1 (test) |
 |---|---|---|

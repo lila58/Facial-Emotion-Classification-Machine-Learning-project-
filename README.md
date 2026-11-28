@@ -1,10 +1,10 @@
 # Classification d'émotions faciales avec la régression logistique
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/UTILISATEUR/NOM-DU-DEPOT/blob/main/Projet_LogReg_Emotions.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1LIzxIHRLSjFhW7ONWOG0Za5IB5J8sLC2?usp=sharing)
 
 Projet de Machine Learning réalisé en 3e année de bachelor **Développement & Intelligence Artificielle** à l'**ECE**.
 
-L'objectif est de reconnaître l'émotion exprimée par un visage parmi **7 catégories** (colère, dégoût, peur, joie, neutre, tristesse, surprise) avec un modèle simple et interprétable : une **régression logistique multinomiale**.
+L'objectif est de reconnaître l'émotion exprimée par un visage parmi **7 catégories** (colère, dégoût, peur, joie, neutre, tristesse, surprise) avec un modèle simple et interprétable : une régression logistique.
 
 ---
 

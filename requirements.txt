@@ -8,7 +8,5 @@ seaborn
 torch
 torchvision
 scikit-learn>=1.6
-kaggle
-
-# Seulement si la partie HOG est incluse dans le notebook
 scikit-image
+kaggle

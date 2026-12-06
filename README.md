@@ -1,6 +1,6 @@
 # Classification d'émotions faciales avec la régression logistique
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/UTILISATEUR/NOM-DU-DEPOT/blob/main/Projet_LogReg_Emotions.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lila58/Facial-Emotion-Classification-Machine-Learning-project-/blob/main/Projet_LogReg_Emotions.ipynb)
 
 Projet de Machine Learning réalisé en 3e année de bachelor **Développement & Intelligence Artificielle** à l'**ECE**.
 

@@ -128,8 +128,7 @@ L'exécution complète prend quelques minutes (la comparaison avec la forêt al�
 ### Option 2 — En local
 
 ```bash
-git clone https://github.com/UTILISATEUR/NOM-DU-DEPOT.git
-cd NOM-DU-DEPOT
+git clone <adresse du dépôt>   
 pip install -r requirements.txt
 ```
 
